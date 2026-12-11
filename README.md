@@ -118,4 +118,5 @@ Also worked with **Flyway, Vite, Tailwind CSS, Playwright, Vitest, and Flask**.
 
 ## Problem Solving
 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=chino)](https://solved.ac/chino)
+[![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?handle=java)](https://solved.ac/java)
+
